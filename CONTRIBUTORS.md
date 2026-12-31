@@ -158,3 +158,5 @@ Copy-paste this row at the **end of the table** and fill your details:
 
 - If your GitHub avatar/name/link looks wrong, just edit **your row** (sometimes people paste the wrong GitHub URL by mistake).
 - Please **append** new entries at the end to avoid merge conflicts.
+
+| <img src="https://github.com/sumitjp07.png?size=80" width="48" alt="sumitjp07 avatar"> | **Sumit Jitendra Patil** | 2nd-year B.Tech CSE student at PCU Pune interested in open source. | [@sumitjp07](https://github.com/sumitjp07) 
