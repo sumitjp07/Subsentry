@@ -392,6 +392,7 @@ export default function Dashboard() {
                     </div>
                     <div className="text-right hidden sm:block">
                       {(() => {
+                        const nativeCurrency = sub.currency || 'USD';
                         const converted = convertCurrencyWithMeta(
                           sub.amount,
                           nativeCurrency,
